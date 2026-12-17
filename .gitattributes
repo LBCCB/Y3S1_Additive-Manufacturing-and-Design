@@ -1,2 +1,2 @@
-鳞甲.stl filter=lfs diff=lfs merge=lfs -text
-布面.stl filter=lfs diff=lfs merge=lfs -text
+hardware/final/scale-armor.stl filter=lfs diff=lfs merge=lfs -text
+hardware/final/cloth.stl filter=lfs diff=lfs merge=lfs -text
